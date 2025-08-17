@@ -1,0 +1,24 @@
+# Normalize line endings
+* text=auto
+
+# Treat common binary types
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+
+# Mark env files as linguist-vendored (not code stats) and ensure no CRLF normalization
+*.env -text linguist-vendored
+backend/.env -text linguist-vendored
+
+# Keep example envs normalized
+.env.example text eol=lf
+backend/.env.example text eol=lf
+
+# Notebooks and large data as binary (if any added later)
+*.ipynb binary
+*.csv text eol=lf
+*.tsv text eol=lf
+

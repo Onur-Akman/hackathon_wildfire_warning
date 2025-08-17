@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+.eggs/
+build/
+dist/
+*.log
+
+# Environments
+.venv/
+venv/
+backend/.venv/
+
+# Env files (keep example)
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+!/.env.example
+backend/.env
+backend/.env.local
+backend/.env.development
+backend/.env.production
+backend/.env.test
+!/backend/.env.example
+
+# OS/Editor
+.DS_Store
+.idea/
+.vscode/
+
+# Cache
+.cache/
+backend/.cache/
+
+# Docker artifacts
+*.pid
+*.pid.lock
